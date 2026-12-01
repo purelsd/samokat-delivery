@@ -1,0 +1,15 @@
+{
+  "name": "samokat-delivery",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Local MCP proxy that injects Samokat OAuth tokens obtained via opencode auth",
+  "license": "Unlicense",
+  "scripts": {
+    "login": "node login.mjs",
+    "import": "node import-tokens.mjs",
+    "start": "node proxy.mjs"
+  },
+  "dependencies": {
+    "opencode-ai": "^0.0.0-dev-202611170722"
+  }
+}
